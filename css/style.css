@@ -22,7 +22,25 @@ nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--ink)}
 .wa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:20;display:flex;align-items:center;gap:8px;padding:13px 20px;border-radius:999px;background:#128c4a;color:#fff;font-weight:600;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.28)}
 .wa:hover{background:#0e7a40}
 .wa svg{width:20px;height:20px;fill:#fff}
-@media (max-width:760px){.hero{grid-template-columns:1fr;gap:28px}.me{order:-1;max-width:230px}}
+@media (max-width:760px){
+  html,body{overflow-x:hidden}
+  .wrap{padding:0 18px}
+  nav{padding:16px 0;gap:10px 16px}
+  nav div{flex-wrap:wrap;gap:8px 16px;font-size:.9rem}
+  .hero{grid-template-columns:1fr;gap:24px;padding:18px 0 36px}
+  .me{order:-1;width:100%;max-width:300px;margin:0 auto}
+  .me img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:center top;box-shadow:10px 10px 0 var(--panel)}
+  .me figcaption{margin-top:20px;justify-content:center}
+  .hero h1{font-size:clamp(2.35rem,11vw,3.2rem)}
+  .role{margin:16px 0 10px}
+  .lead{margin:0 0 22px}
+  .wa{position:static;display:inline-flex;width:100%;justify-content:center;margin-top:8px;box-shadow:none}
+  footer{padding:24px 0 calc(28px + env(safe-area-inset-bottom,0px));text-align:center}
+}
+@media (max-width:480px){
+  .me{max-width:280px}
+  .btns .btn{width:100%;text-align:center}
+}
 .hero h1{font-size:clamp(2.8rem,7.5vw,5.6rem);font-weight:800;letter-spacing:-.035em}
 .hero h1 span{display:block;color:var(--acc)}
 .role{font:500 clamp(1.15rem,2.6vw,1.5rem) var(--head);margin:24px 0 12px}
