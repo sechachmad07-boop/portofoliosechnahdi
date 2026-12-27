@@ -37,3 +37,60 @@ S.forEach(function(d,i){
 });
 setTimeout(function(){rack.classList.remove('boot');show(0)},calm?0:1700);
 })();
+
+(function(){
+var CERTS=[
+{file:"assets/sertifikat/ibm-web-development-fundamentals.png",title:"Web Development Fundamentals",issuer:"IBM SkillsBuild",year:"2026"},
+{file:"assets/sertifikat/cisco-networking-basics.png",title:"Networking Basics",issuer:"Cisco Networking Academy",year:"2026"},
+{file:"assets/sertifikat/cisco-packet-tracer.png",title:"Getting Started with Cisco Packet Tracer",issuer:"Cisco Networking Academy",year:"2026"},
+{file:"assets/sertifikat/cisco-computer-hardware-basics.png",title:"Computer Hardware Basics",issuer:"Cisco Networking Academy",year:"2026"},
+{file:"assets/sertifikat/cisco-operating-systems-basics.png",title:"Operating Systems Basics",issuer:"Cisco Networking Academy",year:"2026"},
+{file:"assets/sertifikat/cisco-linux-essentials.png",title:"Linux Essentials",issuer:"Cisco Networking Academy",year:"2026"},
+{file:"assets/sertifikat/cisco-introduction-to-cybersecurity.png",title:"Introduction to Cybersecurity",issuer:"Cisco Networking Academy",year:"2026"},
+{file:"assets/sertifikat/cisco-introduction-to-iot.png",title:"Introduction to IoT and Digital Transformation",issuer:"Cisco Networking Academy",year:"2026"},
+{file:"assets/sertifikat/cisco-javascript-essentials-1.png",title:"JavaScript Essentials 1",issuer:"Cisco Networking Academy",year:"2026"},
+{file:"assets/sertifikat/cisco-python-essentials-1.png",title:"Python Essentials 1",issuer:"Cisco Networking Academy",year:"2026"},
+{file:"assets/sertifikat/cisco-data-analytics-essentials.png",title:"Data Analytics Essentials",issuer:"Cisco Networking Academy",year:"2026"},
+{file:"assets/sertifikat/cisco-data-science-essentials-python.png",title:"Data Science Essentials with Python",issuer:"Cisco Networking Academy",year:"2026"},
+{file:"assets/sertifikat/simplilearn-introduction-to-ai.png",title:"Introduction to Artificial Intelligence",issuer:"Simplilearn SkillUp",year:"2026"},
+{file:"assets/sertifikat/motivacenter-public-speaking-batch-352.png",title:"Webinar Public Speaking Master Your Voice Batch 352",issuer:"Motiva Center - PT. Duta Neuro Akselerasi",year:"2026"},
+{file:"assets/sertifikat/unis-strategi-bisnis-produk-digital.png",title:"Bedah Strategi Bisnis Produk Digital ala Gen Z",issuer:"Digital Business UNIS Tangerang",year:"2026"}
+];
+var grid=document.getElementById('cert-grid');
+var lb=document.getElementById('lightbox');
+var lbImg=document.getElementById('lightbox-img');
+var lbTitle=document.getElementById('lightbox-title');
+var lbMeta=document.getElementById('lightbox-meta');
+var lbClose=document.getElementById('lightbox-close');
+if(!grid||!lb)return;
+function openLb(c){
+ lbImg.src=c.file;
+ lbImg.alt='Sertifikat '+c.title+' oleh '+c.issuer;
+ lbTitle.textContent=c.title;
+ lbMeta.textContent=c.issuer+' · '+c.year;
+ lb.hidden=false;
+ document.body.style.overflow='hidden';
+ lbClose.focus();
+}
+function closeLb(){
+ lb.hidden=true;
+ lbImg.src='';
+ document.body.style.overflow='';
+}
+CERTS.forEach(function(c){
+ var card=document.createElement('article');card.className='cert-card';
+ var btn=document.createElement('button');btn.type='button';btn.className='cert-thumb';btn.setAttribute('aria-label','Perbesar sertifikat '+c.title);
+ var img=document.createElement('img');img.src=c.file;img.alt='Sertifikat '+c.title+' - '+c.issuer;img.loading='lazy';
+ btn.appendChild(img);
+ btn.addEventListener('click',function(){openLb(c)});
+ var info=document.createElement('div');info.className='cert-info';
+ var h3=document.createElement('h3');h3.textContent=c.title;
+ var p=document.createElement('p');p.textContent=c.issuer+' · '+c.year;
+ info.appendChild(h3);info.appendChild(p);
+ card.appendChild(btn);card.appendChild(info);
+ grid.appendChild(card);
+});
+lbClose.addEventListener('click',closeLb);
+lb.addEventListener('click',function(e){if(e.target===lb)closeLb()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!lb.hidden)closeLb()});
+})();
