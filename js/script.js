@@ -40,6 +40,18 @@ setTimeout(function(){rack.classList.remove('boot');show(0)},calm?0:1700);
 
 (function(){
 var CERTS=[
+{file:"assets/sertifikat/isoc-online-trust-and-safety.png",title:"Introduction to Online Trust and Safety",issuer:"Internet Society Learning",year:"2026"},
+{file:"assets/sertifikat/isoc-internet-governance.png",title:"Internet Governance",issuer:"Internet Society Learning",year:"2026"},
+{file:"assets/sertifikat/isoc-what-internet-needs-to-exist.png",title:"What the Internet Needs to Exist",issuer:"Internet Society Learning",year:"2026"},
+{file:"assets/sertifikat/isoc-what-internet-needs-to-thrive.png",title:"What the Internet Needs to Thrive",issuer:"Internet Society Learning",year:"2026"},
+{file:"assets/sertifikat/hp-life-ai-untuk-pemula.png",title:"Kecerdasan Buatan (AI) untuk Pemula",issuer:"HP LIFE / HP Foundation",year:"2026"},
+{file:"assets/sertifikat/hp-life-berpikir-kritis-ai.png",title:"Berpikir Kritis di Era Kecerdasan Buatan",issuer:"HP LIFE / HP Foundation",year:"2026"},
+{file:"assets/sertifikat/hp-life-keamanan-siber.png",title:"Pengantar untuk Pemahaman Keamanan Siber",issuer:"HP LIFE / HP Foundation",year:"2026"},
+{file:"assets/sertifikat/hp-life-kepemimpinan-efektif.png",title:"Kepemimpinan yang Efektif",issuer:"HP LIFE / HP Foundation",year:"2026"},
+{file:"assets/sertifikat/scientropic-ai-zero-to-builder.png",title:"Artificial Intelligence: From Zero to Builder",issuer:"Scientropic Academy",year:"2026"},
+{file:"assets/sertifikat/scientropic-cybersecurity-zero-to-defender.png",title:"Cybersecurity: From Zero to Defender",issuer:"Scientropic Academy",year:"2026"},
+{file:"assets/sertifikat/nusantara-muda-strategi-lomba.png",title:"Raih Prestasi Tanpa Batas: Tips Menulis Esai, Strategi Memenangkan Lomba, dan Akses Pendanaan Kampus",issuer:"Lembaga Setara Prisma Nusantara (Nusantara Muda)",year:"2026"},
+{file:"assets/sertifikat/mauas-langkah-praktis-rups.png",title:"Langkah Praktis RUPS Tahunan dan Laporan Tahunan PT",issuer:"MAUAS Kenotariatan",year:"2026"},
 {file:"assets/sertifikat/ibm-web-development-fundamentals.png",title:"Web Development Fundamentals",issuer:"IBM SkillsBuild",year:"2026"},
 {file:"assets/sertifikat/cisco-networking-basics.png",title:"Networking Basics",issuer:"Cisco Networking Academy",year:"2026"},
 {file:"assets/sertifikat/cisco-packet-tracer.png",title:"Getting Started with Cisco Packet Tracer",issuer:"Cisco Networking Academy",year:"2026"},
