@@ -40,6 +40,9 @@ setTimeout(function(){rack.classList.remove('boot');show(0)},calm?0:1700);
 
 (function(){
 var CERTS=[
+{file:"assets/sertifikat/edukarya-strategi-tools-ai.png",title:"Webinar Nasional: Strategi Pemanfaatan Tools AI untuk Meningkatkan Produktivitas Sehari-hari",issuer:"Edukarya & Guru Karta",year:"2026"},
+{file:"assets/sertifikat/linux-foundation-lfd126-ai-vulnerabilities.png",title:"Finding and Fixing Vulnerabilities Using AI (LFD126)",issuer:"The Linux Foundation Education",year:"2026"},
+{file:"assets/sertifikat/unp-kediri-from-ideas-to-impact.png",title:"From Ideas to Impact: Transforming Critical Thinking into Innovative and Impactful Essays",issuer:"UKM Penalaran dan Penelitian Nusantara, UNP Kediri",year:"2026"},
 {file:"assets/sertifikat/isoc-online-trust-and-safety.png",title:"Introduction to Online Trust and Safety",issuer:"Internet Society Learning",year:"2026"},
 {file:"assets/sertifikat/isoc-internet-governance.png",title:"Internet Governance",issuer:"Internet Society Learning",year:"2026"},
 {file:"assets/sertifikat/isoc-what-internet-needs-to-exist.png",title:"What the Internet Needs to Exist",issuer:"Internet Society Learning",year:"2026"},
